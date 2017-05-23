@@ -1,0 +1,5 @@
+CardRecord cardRecord = new ServantCardRecord();
+cardRecord.OnManaCostChanged += (eventCardRecord) => 
+{
+//函數內容
+};
