@@ -3,3 +3,8 @@ cardRecord.OnManaCostChanged += (eventCardRecord) =>
 {
 //函數內容
 };
+
+field.OnCardChanged += (fieldCard, chageCode) => 
+{
+//函數內容
+};
