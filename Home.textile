@@ -1,10 +1,12 @@
-CardRecord cardRecord = new ServantCardRecord();
-cardRecord.OnManaCostChanged += (eventCardRecord) => 
-{
-//函數內容
-};
+玩家可以操作的Operation：10個
 
-field.OnCardChanged += (fieldCard, chageCode) => 
-{
-//函數內容
-};
+GamePlayer.ChangeHand
+EndRound
+TargetDisplayServant
+NonTargetDisplayServant
+TargetCastSpell
+NonTargeCasttSpell
+TargetEquipWeapon
+NonTargetEquipWeapon
+ServantAttack
+HeroAttack
